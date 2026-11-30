@@ -23,12 +23,6 @@
 
 ---
 
-
-**🏆 Github Profile Trophy**
-
-![https://github.com/ryo-ma/](https://github-profile-trophy.vercel.app/?username=HenryJi529&theme=onedark)
-
-
 **🙋‍♀️ My followers**
 <!--START_SECTION:top-followers-->
 <table>
