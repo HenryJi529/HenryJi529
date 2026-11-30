@@ -23,21 +23,6 @@
 
 ---
 
-**📊 Monthly coding time**
-
-<!--START_SECTION:waka-->
-
-```txt
-Other        1 hr 10 mins          █████████████▒░░░░░░░░░░░   53.29 %
-Python       34 mins               ██████▓░░░░░░░░░░░░░░░░░░   26.07 %
-TypeScript   12 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.60 %
-Java         10 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
-Bash         4 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.08 %
-```
-
-<!--END_SECTION:waka-->
-
----
 
 **🏆 Github Profile Trophy**
 
