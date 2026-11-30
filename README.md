@@ -182,5 +182,3 @@
 </table>
 <!--END_SECTION:top-followers-->
 
-**🌟 [Projects starred by me](https://github.com/maguowei/starred)**  
-    [My Awesome Stars](AWESOME-STARS.md)
