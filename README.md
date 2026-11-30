@@ -84,34 +84,34 @@ Bash         4 mins                ▓░░░░░░░░░░░░░░
       <a href="https://github.com/seniorvuejsdeveloper">Senior Vue.js Developer</a>
     </td>
     <td align="center">
-      <a href="https://github.com/pwnedroot">
-        <img src="https://avatars2.githubusercontent.com/u/176189052" width="100px;" alt="pwnedroot"/>
-      </a>
-      <br />
-      <a href="https://github.com/pwnedroot">pwnedroot</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/shahidazam2020-oss">
         <img src="https://avatars2.githubusercontent.com/u/242987063" width="100px;" alt="shahidazam2020-oss"/>
       </a>
       <br />
       <a href="https://github.com/shahidazam2020-oss">Shahid Azam</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
-      <a href="https://github.com/lucasrmagalhaes">
-        <img src="https://avatars2.githubusercontent.com/u/43296467" width="100px;" alt="lucasrmagalhaes"/>
+      <a href="https://github.com/Nai64">
+        <img src="https://avatars2.githubusercontent.com/u/122532548" width="100px;" alt="Nai64"/>
       </a>
       <br />
-      <a href="https://github.com/lucasrmagalhaes">Lucas Magalhães</a>
+      <a href="https://github.com/Nai64">nai</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/pinhe91">
         <img src="https://avatars2.githubusercontent.com/u/79625284" width="100px;" alt="pinhe91"/>
       </a>
       <br />
       <a href="https://github.com/pinhe91">Han Mei</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/lucasrmagalhaes">
+        <img src="https://avatars2.githubusercontent.com/u/43296467" width="100px;" alt="lucasrmagalhaes"/>
+      </a>
+      <br />
+      <a href="https://github.com/lucasrmagalhaes">Lucas Magalhães</a>
     </td>
     <td align="center">
       <a href="https://github.com/lilaroky">
@@ -121,18 +121,18 @@ Bash         4 mins                ▓░░░░░░░░░░░░░░
       <a href="https://github.com/lilaroky">Lila</a>
     </td>
     <td align="center">
-      <a href="https://github.com/pgsohail">
-        <img src="https://avatars2.githubusercontent.com/u/68015534" width="100px;" alt="pgsohail"/>
-      </a>
-      <br />
-      <a href="https://github.com/pgsohail">SOHAIL SADIQ</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/lxlynx">
         <img src="https://avatars2.githubusercontent.com/u/324573839" width="100px;" alt="lxlynx"/>
       </a>
       <br />
       <a href="https://github.com/lxlynx">Alexander Cardoza</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/pgsohail">
+        <img src="https://avatars2.githubusercontent.com/u/68015534" width="100px;" alt="pgsohail"/>
+      </a>
+      <br />
+      <a href="https://github.com/pgsohail">SOHAIL SADIQ</a>
     </td>
     <td align="center">
       <a href="https://github.com/prathamparmar1">
@@ -165,6 +165,13 @@ Bash         4 mins                ▓░░░░░░░░░░░░░░
       <a href="https://github.com/rohit-ghadge">Rohit Ghadge</a>
     </td>
     <td align="center">
+      <a href="https://github.com/surenjanath">
+        <img src="https://avatars2.githubusercontent.com/u/42503383" width="100px;" alt="surenjanath"/>
+      </a>
+      <br />
+      <a href="https://github.com/surenjanath">Surenjanath Singh</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/LLLLM01">
         <img src="https://avatars2.githubusercontent.com/u/109198970" width="100px;" alt="LLLLM01"/>
       </a>
@@ -176,7 +183,7 @@ Bash         4 mins                ▓░░░░░░░░░░░░░░
         <img src="https://avatars2.githubusercontent.com/u/50262126" width="100px;" alt="PearlyWave"/>
       </a>
       <br />
-      <a href="https://github.com/PearlyWave">Eric Ji</a>
+      <a href="https://github.com/PearlyWave">PearlyWave</a>
     </td>
     <td align="center">
       <a href="https://github.com/Miercy">
@@ -191,13 +198,6 @@ Bash         4 mins                ▓░░░░░░░░░░░░░░
       </a>
       <br />
       <a href="https://github.com/GreyKL">GreyKL</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/yeisonxz">
-        <img src="https://avatars2.githubusercontent.com/u/334178495" width="100px;" alt="yeisonxz"/>
-      </a>
-      <br />
-      <a href="https://github.com/yeisonxz">yeisonxz</a>
     </td>
   </tr>
 </table>
