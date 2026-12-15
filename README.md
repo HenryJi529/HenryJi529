@@ -49,13 +49,6 @@
       <a href="https://github.com/cumsoft">cumsoft</a>
     </td>
     <td align="center">
-      <a href="https://github.com/S4IL21">
-        <img src="https://avatars2.githubusercontent.com/u/126200245" width="100px;" alt="S4IL21"/>
-      </a>
-      <br />
-      <a href="https://github.com/S4IL21">S4IL</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/seniorvuejsdeveloper">
         <img src="https://avatars2.githubusercontent.com/u/147451557" width="100px;" alt="seniorvuejsdeveloper"/>
       </a>
@@ -76,8 +69,6 @@
       <br />
       <a href="https://github.com/Nai64">nai</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/pinhe91">
         <img src="https://avatars2.githubusercontent.com/u/79625284" width="100px;" alt="pinhe91"/>
@@ -85,6 +76,8 @@
       <br />
       <a href="https://github.com/pinhe91">Han Mei</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/lucasrmagalhaes">
         <img src="https://avatars2.githubusercontent.com/u/43296467" width="100px;" alt="lucasrmagalhaes"/>
@@ -127,8 +120,6 @@
       <br />
       <a href="https://github.com/CallbackCat777">CallBack Cat</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/dirkarnez">
         <img src="https://avatars2.githubusercontent.com/u/26408605" width="100px;" alt="dirkarnez"/>
@@ -136,6 +127,8 @@
       <br />
       <a href="https://github.com/dirkarnez">Dirk Arnez</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/rohit-ghadge">
         <img src="https://avatars2.githubusercontent.com/u/57706022" width="100px;" alt="rohit-ghadge"/>
@@ -177,6 +170,13 @@
       </a>
       <br />
       <a href="https://github.com/GreyKL">GreyKL</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/yeisonxz">
+        <img src="https://avatars2.githubusercontent.com/u/334178495" width="100px;" alt="yeisonxz"/>
+      </a>
+      <br />
+      <a href="https://github.com/yeisonxz">yeisonxz</a>
     </td>
   </tr>
 </table>
