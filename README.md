@@ -49,18 +49,18 @@
       <a href="https://github.com/cumsoft">cumsoft</a>
     </td>
     <td align="center">
-      <a href="https://github.com/seniorvuejsdeveloper">
-        <img src="https://avatars2.githubusercontent.com/u/147451557" width="100px;" alt="seniorvuejsdeveloper"/>
-      </a>
-      <br />
-      <a href="https://github.com/seniorvuejsdeveloper">Senior Vue.js Developer</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/shahidazam2020-oss">
         <img src="https://avatars2.githubusercontent.com/u/242987063" width="100px;" alt="shahidazam2020-oss"/>
       </a>
       <br />
       <a href="https://github.com/shahidazam2020-oss">Shahid Azam</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/seniorvuejsdeveloper">
+        <img src="https://avatars2.githubusercontent.com/u/147451557" width="100px;" alt="seniorvuejsdeveloper"/>
+      </a>
+      <br />
+      <a href="https://github.com/seniorvuejsdeveloper">Senior Vue.js Developer</a>
     </td>
     <td align="center">
       <a href="https://github.com/Nai64">
