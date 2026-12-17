@@ -86,18 +86,18 @@
       <a href="https://github.com/lucasrmagalhaes">Lucas Magalhães</a>
     </td>
     <td align="center">
-      <a href="https://github.com/lilaroky">
-        <img src="https://avatars2.githubusercontent.com/u/93484212" width="100px;" alt="lilaroky"/>
-      </a>
-      <br />
-      <a href="https://github.com/lilaroky">Lila</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/lxlynx">
         <img src="https://avatars2.githubusercontent.com/u/324573839" width="100px;" alt="lxlynx"/>
       </a>
       <br />
       <a href="https://github.com/lxlynx">Alexander Cardoza</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/lilaroky">
+        <img src="https://avatars2.githubusercontent.com/u/93484212" width="100px;" alt="lilaroky"/>
+      </a>
+      <br />
+      <a href="https://github.com/lilaroky">Lila</a>
     </td>
     <td align="center">
       <a href="https://github.com/pgsohail">
