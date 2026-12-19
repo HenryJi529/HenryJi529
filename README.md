@@ -158,18 +158,18 @@
       <a href="https://github.com/PearlyWave">PearlyWave</a>
     </td>
     <td align="center">
-      <a href="https://github.com/Miercy">
-        <img src="https://avatars2.githubusercontent.com/u/107945380" width="100px;" alt="Miercy"/>
-      </a>
-      <br />
-      <a href="https://github.com/Miercy">Miercy</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/GreyKL">
         <img src="https://avatars2.githubusercontent.com/u/38514823" width="100px;" alt="GreyKL"/>
       </a>
       <br />
       <a href="https://github.com/GreyKL">GreyKL</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Miercy">
+        <img src="https://avatars2.githubusercontent.com/u/107945380" width="100px;" alt="Miercy"/>
+      </a>
+      <br />
+      <a href="https://github.com/Miercy">Miercy</a>
     </td>
     <td align="center">
       <a href="https://github.com/yeisonxz">
