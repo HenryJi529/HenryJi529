@@ -107,6 +107,13 @@
       <a href="https://github.com/pgsohail">SOHAIL SADIQ</a>
     </td>
     <td align="center">
+      <a href="https://github.com/honeydatax">
+        <img src="https://avatars2.githubusercontent.com/u/16432726" width="100px;" alt="honeydatax"/>
+      </a>
+      <br />
+      <a href="https://github.com/honeydatax">Honeydatax</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/prathamparmar1">
         <img src="https://avatars2.githubusercontent.com/u/182216275" width="100px;" alt="prathamparmar1"/>
       </a>
@@ -120,6 +127,8 @@
       <br />
       <a href="https://github.com/CallbackCat777">CallBack Cat</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/dirkarnez">
         <img src="https://avatars2.githubusercontent.com/u/26408605" width="100px;" alt="dirkarnez"/>
@@ -127,8 +136,6 @@
       <br />
       <a href="https://github.com/dirkarnez">Dirk Arnez</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/rohit-ghadge">
         <img src="https://avatars2.githubusercontent.com/u/57706022" width="100px;" alt="rohit-ghadge"/>
@@ -170,13 +177,6 @@
       </a>
       <br />
       <a href="https://github.com/Miercy">Miercy</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/yeisonxz">
-        <img src="https://avatars2.githubusercontent.com/u/334178495" width="100px;" alt="yeisonxz"/>
-      </a>
-      <br />
-      <a href="https://github.com/yeisonxz">yeisonxz</a>
     </td>
   </tr>
 </table>
